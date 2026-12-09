@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Royal Gems - luxury jewelry: rings, necklaces, earrings and bracelets.">
+    <title>Royal Gems | Luxury Jewelry</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <a href="#home" class="logo">ROYAL<span>GEMS</span></a>
+
+        <nav id="mainNav">
+            <a href="#home">Home</a>
+            <a href="#shop">Shop</a>
+            <a href="#about">About</a>
+        </nav>
+
+        <div class="nav-actions">
+            <button id="searchToggle" aria-label="Search">⌕</button>
+            <button id="cartToggle" aria-label="Shopping cart">
+                🛍 <span id="cartCount">0</span>
+            </button>
+            <button id="menuToggle" aria-label="Open menu">☰</button>
+        </div>
+    </header>
+
+    <!-- Search -->
+    <div class="search-panel" id="searchPanel">
+        <input type="search" id="searchInput" placeholder="Search jewelry...">
+    </div>
+
+    <!-- Hero Slider -->
+    <section class="hero" id="home">
+        <div class="hero-slide active"
+             style="background-image:url('https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=1600')">
+            <div class="hero-content">
+                <p>TIMELESS ELEGANCE</p>
+                <h1>Discover Your<br>Perfect Sparkle</h1>
+                <a href="#shop" class="gold-button">EXPLORE COLLECTION</a>
+            </div>
+        </div>
+
+        <div class="hero-slide"
+             style="background-image:url('https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=1600')">
+            <div class="hero-content">
+                <p>BEAUTY IN EVERY DETAIL</p>
+                <h1>Jewelry Made<br>For You</h1>
+                <a href="#shop" class="gold-button">SHOP NOW</a>
+            </div>
+        </div>
+
+        <div class="hero-slide"
+             style="background-image:url('https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=1600')">
+            <div class="hero-content">
+                <p>THE ART OF LUXURY</p>
+                <h1>Make Every<br>Moment Special</h1>
+                <a href="#shop" class="gold-button">VIEW COLLECTION</a>
+            </div>
+        </div>
+
+        <button class="slide-arrow previous" id="previousSlide" aria-label="Previous slide">❮</button>
+        <button class="slide-arrow next" id="nextSlide" aria-label="Next slide">❯</button>
+        <div class="slide-dots" id="slideDots"></div>
+    </section>
+
+    <!-- Categories -->
+    <section class="categories" id="shop">
+        <h2>Explore Collections</h2>
+        <div class="category-list">
+            <button class="category active" data-filter="all"><span>✧</span> All</button>
+            <button class="category" data-filter="rings"><span>💍</span> Rings</button>
+            <button class="category" data-filter="necklaces"><span>♢</span> Necklaces</button>
+            <button class="category" data-filter="earrings"><span>✦</span> Earrings</button>
+            <button class="category" data-filter="bracelets"><span>◎</span> Bracelets</button>
+        </div>
+
+        <div class="section-heading">
+            <h2>Our Luxury Collection</h2>
+            <p>Discover jewelry that defines elegance.</p>
+        </div>
+
+        <!-- Products are inserted by JavaScript -->
+        <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <!-- About -->
+    <section class="about" id="about">
+        <div>
+            <p class="eyebrow">OUR STORY</p>
+            <h2>Elegance That Lasts Forever</h2>
+            <p>
+                At Royal Gems, we celebrate beauty, craftsmanship
+                and timeless style. Explore a collection designed
+                to make every occasion memorable.
+            </p>
+            <a href="#shop" class="gold-button">DISCOVER MORE</a>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+        <h2>Join Our Luxury Community</h2>
+        <p>Receive updates about new collections and special offers.</p>
+        <form id="newsletterForm">
+            <input type="email" placeholder="Enter your email" required>
+            <button class="gold-button" type="submit">SUBSCRIBE</button>
+        </form>
+        <p id="newsletterMessage"></p>
+    </section>
+
+    <!-- Shopping Cart -->
+    <aside class="cart-panel" id="cartPanel">
+        <div class="cart-header">
+            <h2>Your Shopping Bag</h2>
+            <button id="closeCart" aria-label="Close cart">✕</button>
+        </div>
+
+        <div id="cartItems"></div>
+
+        <div class="cart-footer">
+            <h3>Total: <span id="cartTotal">KSh 0</span></h3>
+            <button id="checkoutButton" class="gold-button">CHECKOUT</button>
+        </div>
+    </aside>
+
+    <div class="overlay" id="overlay"></div>
+
+    <!-- Footer -->
+    <footer>
+        <h2>ROYAL<span>GEMS</span></h2>
+        <p>Luxury • Beauty • Elegance</p>
+        <p>© 2026 Royal Gems. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
