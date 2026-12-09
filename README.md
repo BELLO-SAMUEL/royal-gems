@@ -61,13 +61,6 @@ Add an object to the `products` array in `script.js`:
 
 `id` must be unique.
 
-## 🌍 Deploy Free with GitHub Pages
-
-1. Push the project to GitHub.
-2. Repo → **Settings → Pages**.
-3. Source: **Deploy from a branch** → branch `main`, folder `/ (root)` → **Save**.
-4. Your site goes live at `https://YOUR-USERNAME.github.io/royal-gems/`.
-
 ## 📝 Notes
 
 - Images load from Unsplash, so an internet connection is needed. For production, download them into an `images/` folder.
